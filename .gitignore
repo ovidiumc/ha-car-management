@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Home Assistant local test instance
+config/
+.HA_VERSION
+.storage/
+home-assistant.log*
+home-assistant_v2.db
+home-assistant_v2.db-shm
+home-assistant_v2.db-wal

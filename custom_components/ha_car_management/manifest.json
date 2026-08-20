@@ -1,0 +1,12 @@
+{
+  "domain": "ha_car_management",
+  "name": "Car Management",
+  "codeowners": ["@ovidiumc"],
+  "config_flow": true,
+  "documentation": "https://github.com/ovidiumc/ha-car-management",
+  "integration_type": "device",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/ovidiumc/ha-car-management/issues",
+  "requirements": [],
+  "version": "1.1.0"
+}

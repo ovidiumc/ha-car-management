@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adaugă o mașină",
+        "description": "Introdu numărul de înmatriculare și datele de expirare pe care vrei să le urmărești. Datele sunt opționale — dacă lași un câmp gol, senzorul aferent rămâne `unknown` până îl completezi.",
+        "data": {
+          "numar_masina": "Număr înmatriculare",
+          "data_itp": "Data expirare ITP",
+          "data_rca": "Data expirare RCA",
+          "data_rovinieta": "Data expirare rovinietă",
+          "data_service": "Data următorului service / revizie"
+        }
+      }
+    },
+    "error": {
+      "invalid_plate": "Numărul de înmatriculare nu poate fi gol."
+    },
+    "abort": {
+      "already_configured": "Această mașină este deja configurată."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Setările mașinii",
+        "description": "Modifică numărul de înmatriculare sau datele de expirare. Senzorii se reîncarcă imediat după salvare.",
+        "data": {
+          "numar_masina": "Număr înmatriculare",
+          "data_itp": "Data expirare ITP",
+          "data_rca": "Data expirare RCA",
+          "data_rovinieta": "Data expirare rovinietă",
+          "data_service": "Data următorului service / revizie"
+        }
+      }
+    },
+    "error": {
+      "invalid_plate": "Numărul de înmatriculare nu poate fi gol.",
+      "already_configured": "Altă mașină folosește deja acest număr de înmatriculare."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "itp": { "name": "ITP" },
+      "rca": { "name": "RCA" },
+      "rovinieta": { "name": "Rovinietă" },
+      "service": { "name": "Service" }
+    }
+  }
+}

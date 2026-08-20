@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a vehicle",
+        "description": "Enter the licence plate and the expiry dates you want to track. Dates are optional — leave a field empty and its sensor will report `unknown` until you fill it in.",
+        "data": {
+          "numar_masina": "Licence plate",
+          "data_itp": "ITP expiry date",
+          "data_rca": "RCA expiry date",
+          "data_rovinieta": "Road tax (rovinieta) expiry date",
+          "data_service": "Next service / inspection date"
+        }
+      }
+    },
+    "error": {
+      "invalid_plate": "The licence plate cannot be empty."
+    },
+    "abort": {
+      "already_configured": "This vehicle is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vehicle settings",
+        "description": "Update the licence plate or the expiry dates. The sensors reload immediately after saving.",
+        "data": {
+          "numar_masina": "Licence plate",
+          "data_itp": "ITP expiry date",
+          "data_rca": "RCA expiry date",
+          "data_rovinieta": "Road tax (rovinieta) expiry date",
+          "data_service": "Next service / inspection date"
+        }
+      }
+    },
+    "error": {
+      "invalid_plate": "The licence plate cannot be empty.",
+      "already_configured": "Another vehicle already uses this licence plate."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "itp": { "name": "ITP" },
+      "rca": { "name": "RCA" },
+      "rovinieta": { "name": "Rovinieta" },
+      "service": { "name": "Service" }
+    }
+  }
+}
