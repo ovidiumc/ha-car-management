@@ -192,7 +192,3 @@ docker run --rm -p 8123:8123 \
 ```
 
 Apoi deschide `http://localhost:8123`, treci prin onboarding și adaugă integrarea.
-
-## Licență
-
-MIT
